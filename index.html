@@ -195,12 +195,12 @@
     <div class="brand">
       <div class="brand-logo mono">RS</div>
       <div>
-        <div class="brand-title">REDE SUBTERRÂNEA <span class="pill pill-cyan mono" style="margin-left:6px;">Questão 5 • Do Dado ao Produto</span></div>
+        <div class="brand-title">REDE SUBTERRÂNEA <span class="pill pill-cyan mono" style="margin-left:6px;">Do Dado ao Produto</span></div>
         <div class="brand-sub">UNINASSAU Salvador • Sistemas de Informação (6º Período) • Orientação: Prof. Elisandro Lima</div>
       </div>
     </div>
     <div class="topbar-right">
-      <span id="slideBadge" class="pill pill-emerald">5A • Visão Geral</span>
+      <span id="slideBadge" class="pill pill-emerald">Visão Geral</span>
       <div class="counter-box mono">SLIDE <strong id="slideNum" class="highlight-cyan">01</strong> / 10</div>
     </div>
   </header>
@@ -208,8 +208,8 @@
   <!-- MAIN STAGE -->
   <main class="stage">
 
-    <!-- SLIDE 01: HERO VISUAL (MAPA DA ROTA + ESCOPO) -->
-    <section class="slide active" data-category="5A • Visão Geral">
+    <!-- SLIDE 01: HERO VISUAL -->
+    <section class="slide active" data-category="Visão Geral">
       <div class="grid-hero">
         <div>
           <span class="pill pill-cyan mono" style="margin-bottom:0.75rem;">
@@ -311,8 +311,8 @@
       </div>
     </section>
 
-    <!-- SLIDE 02: SIMULAÇÃO 3D INTERATIVA (PV-01 -> PV-02 -> PV-03) -->
-    <section class="slide" data-category="5A • Simulação 3D Hidráulica">
+    <!-- SLIDE 02: SIMULAÇÃO 3D INTERATIVA -->
+    <section class="slide" data-category="Simulação 3D Hidráulica">
       <div class="header-flex">
         <div>
           <span class="kicker mono">Simulação 3D Interativa • Diferencial de Vazão (ΔQ)</span>
@@ -332,7 +332,7 @@
             <text x="18" y="256" fill="#38bdf8" font-size="11" font-family="monospace">MARGEM DO DIQUE DO TORORÓ (TRAÇADO MARGINAL — SEM CRUZAR A LÂMINA D'ÁGUA)</text>
 
             <rect x="65" y="128" width="630" height="44" rx="6" fill="#0f172a" stroke="#334155" stroke-width="2" />
-            <rect x="67" y="150" width="626" height="20" fill="rgba(34, 211, 238, 0.35)" />
+            <rect id="pipeWaterFill" x="67" y="150" width="626" height="20" fill="rgba(34, 211, 238, 0.35)" />
             <line x1="80" y1="156" x2="680" y2="156" stroke="#22d3ee" stroke-width="3" class="water-flow-line" />
 
             <g id="debrisBlock" opacity="0.15">
@@ -410,10 +410,10 @@
       </div>
     </section>
 
-    <!-- SLIDE 03: ECOSSISTEMA B2G & ODS (DIAGRAMA HUB-AND-SPOKE) -->
-    <section class="slide" data-category="5A • Público-Alvo e ODS">
+    <!-- SLIDE 03: ECOSSISTEMA B2G & ODS -->
+    <section class="slide" data-category="Público-Alvo e ODS">
       <div style="margin-bottom:0.85rem;">
-        <span class="kicker mono">5A • Operação B2G & Agenda 2030</span>
+        <span class="kicker mono">Operação B2G & Agenda 2030</span>
         <h2>Proteção de Enchentes no Corredor Centenário / Vasco / Dique</h2>
       </div>
 
@@ -481,10 +481,10 @@
       </div>
     </section>
 
-    <!-- SLIDE 04: STACK REAL VS. ARQUITETURA ESCALÁVEL (VISUAL EM CAMADAS) -->
-    <section class="slide" data-category="Arquitetura • Real vs. Escalável">
+    <!-- SLIDE 04: STACK REAL VS. ARQUITETURA ESCALÁVEL -->
+    <section class="slide" data-category="Arquitetura Técnica">
       <div style="margin-bottom:0.9rem;">
-        <span class="kicker mono">Item 2 • Transparência Arquitetural</span>
+        <span class="kicker mono">Separação de Escopo Tecnológico</span>
         <h2>Protótipo Atual (Hoje) vs. Escala Municipal (Fase Futura)</h2>
       </div>
 
@@ -554,9 +554,9 @@
     </section>
 
     <!-- SLIDE 05: BIG DATA PIPELINE & 5 Vs -->
-    <section class="slide" data-category="5B • Papel do Big Data">
+    <section class="slide" data-category="Engenharia de Big Data">
       <div style="margin-bottom:0.85rem;">
-        <span class="kicker mono">5B • Arquitetura Analítica em Escala Municipal</span>
+        <span class="kicker mono">Arquitetura Analítica em Escala Municipal</span>
         <h2>Pipeline Big Data: Da Coleta na Borda à Predição Sazonal</h2>
       </div>
 
@@ -625,11 +625,11 @@
       </div>
     </section>
 
-    <!-- SLIDE 06: SEGURANÇA & BARREIRA ZERO-TRUST (SPOOFING VASCO) -->
-    <section class="slide" data-category="5C • Segurança Cibernética">
+    <!-- SLIDE 06: SEGURANÇA & BARREIRA ZERO-TRUST -->
+    <section class="slide" data-category="Segurança Cibernética">
       <div class="header-flex">
         <div>
-          <span class="kicker mono highlight-rose">5C • Zero-Trust, OWASP IoT Top 10 & NISTIR 8259A</span>
+          <span class="kicker mono highlight-rose">Zero-Trust, OWASP IoT Top 10 & NISTIR 8259A</span>
           <h2>Detecção de Spoofing de Sensores na Av. Vasco da Gama</h2>
         </div>
         <button class="btn btn-rose" onclick="simulateSpoofing()">⚡ Testar Bloqueio de Spoofing</button>
@@ -672,10 +672,10 @@
       </div>
     </section>
 
-    <!-- SLIDE 07: BLINDAGEM JURÍDICA & LGPD (FLUXO VISUAL) -->
-    <section class="slide" data-category="5C • LGPD, DPO e AI Owner">
+    <!-- SLIDE 07: BLINDAGEM JURÍDICA & LGPD -->
+    <section class="slide" data-category="LGPD, DPO e AI Owner">
       <div style="margin-bottom:0.85rem;">
-        <span class="kicker mono highlight-emerald">5C • Privacidade desde a Concepção & Governança</span>
+        <span class="kicker mono highlight-emerald">Privacidade desde a Concepção & Governança</span>
         <h2>Blindagem contra Processos: LGPD, ISO 27001 e ISO 42001</h2>
       </div>
 
@@ -722,9 +722,9 @@
     </section>
 
     <!-- SLIDE 08: COCKPIT OPERACIONAL CODESAL & INTERDISCIPLINARIDADE -->
-    <section class="slide" data-category="5D • UX e Interdisciplinaridade">
+    <section class="slide" data-category="UX e Interdisciplinaridade">
       <div style="margin-bottom:0.85rem;">
-        <span class="kicker mono">5D • UX de Crise (&lt; 10s) & Conexão Curricular</span>
+        <span class="kicker mono">UX de Crise (&lt; 10s) & Conexão Curricular</span>
         <h2>Painel CODESAL — Corredor Centenário / Vasco / Dique</h2>
       </div>
 
@@ -799,9 +799,9 @@
     </section>
 
     <!-- SLIDE 09: ROADMAP VISUAL DE VALIDAÇÃO -->
-    <section class="slide" data-category="5D • Cronograma e Validação">
+    <section class="slide" data-category="Cronograma e Validação">
       <div style="margin-bottom:0.85rem;">
-        <span class="kicker mono highlight-emerald">5D • Evolução do 6º ao 8º Período (Item 3)</span>
+        <span class="kicker mono highlight-emerald">Evolução do 6º ao 8º Período</span>
         <h2>Implantação Piloto no Corredor Centenário / Vasco / Dique</h2>
       </div>
 
@@ -848,7 +848,7 @@
     </section>
 
     <!-- SLIDE 10: ENCERRAMENTO EXECUTIVO -->
-    <section class="slide" data-category="Encerramento • Síntese Final">
+    <section class="slide" data-category="Encerramento">
       <div style="text-align:center; max-width:880px; margin:0 auto 1.25rem auto;">
         <span class="pill pill-cyan mono" style="margin-bottom:0.65rem;">Do Dado ao Produto • UNINASSAU 2026</span>
         <h1>Big Data e Segurança unidos para <span class="highlight-emerald">proteger Salvador antes da enchente.</span></h1>
